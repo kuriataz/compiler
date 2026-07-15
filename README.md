@@ -1,9 +1,5 @@
-Zofia Kuriata, 272362
+Usage (optimized):
+./kompilator <input_file> <output_file>
 
-Wywołanie z optymalizacjami:
-./kompilator <nazwa pliku wejściowego> <nazwa pliku wyjściowego>
-
-Wywołanie bez optymalizacji:
-./kompilator <nazwa pliku wejściowego> <nazwa pliku wyjściowego> -f -b -c -u -r
-
-Do testów podaję wersję z optymalizacjami.
+Usage (unoptimized):
+./kompilator <input_file> <output_file> -f -b -c -u -r
